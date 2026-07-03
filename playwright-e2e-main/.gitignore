@@ -1,0 +1,16 @@
+node_modules/
+.env
+/test-results/
+/playwright-report/
+/playwright/.cache/
+/screenshots/
+/LoginAuth.json
+.vscode/
+.claude/settings.local.json
+.github/instructions/
+accessibility-results.json
+# Snyk Security Extension - AI Rules (auto-generated)
+.github\instructions\snyk_rules.instructions.md
+
+# Snyk Security Extension - AI Rules (auto-generated)
+.github/instructions/snyk_rules.instructions.md
